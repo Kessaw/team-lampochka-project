@@ -1,0 +1,32 @@
+.invitation {
+    margin-top: 50px;
+    padding: 50px 64px 74px 64px;
+    background: #d8ed83;
+
+    &__wrapper {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+    }
+
+    &__content {
+        justify-self: center;
+
+        &-btn {
+            display: block;
+            margin-top: 15px;
+            border-radius: 24px;
+            width: 231px;
+            height: 48px;
+            background: #20291f;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-weight: 500;
+            font-size: 14px;
+            font-style: normal;
+            line-height: normal;
+            color: #fff;
+            cursor: pointer;
+        }
+    }
+}
