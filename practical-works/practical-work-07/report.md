@@ -12,14 +12,14 @@
 
 **Участники:** 15 человек в возрасте от 16 лет и старше.
 
-**Ссылка на опрос:** [Проверка прототипа сайта «шагом»](https://docs.google.com/forms/d/e/1FAIpQLSf0nO1WuyjAKHati9WqDAXy6p3M7jD0lH9EKbk1lEvS9aShUw/viewform)
+**Ссылка на опрос:** https://docs.google.com/forms/d/e/1FAIpQLSf0nO1WuyjAKHati9WqDAXy6p3M7jD0lH9EKbk1lEvS9aShUw/viewform
+
+**Ссылка на результаты опроса:** https://docs.google.com/forms/d/1eWLMy5VSmyvgtQO1pcSllyqOxpJYrdHgcAvdq9yEGk0/viewanalytics
 
 **Материалы работы:**
 
-* вопросы анкеты — [`questionnaire.md`](questionnaire.md);
-* скрипт для автоматического создания формы — [`survey/create-google-form.gs`](survey/create-google-form.gs);
-* 15 анкет с ответами — [`survey/responses.csv`](survey/responses.csv);
-* скриншоты результатов — [`assets/`](assets/).
+* исходник прототипа — [`src/`](src/);
+* скриншоты результатов и макеты «до/после» — [`assets/`](assets/).
 
 ---
 
@@ -111,7 +111,7 @@
 
 ### 2.3. Сводка ответов
 
-Ниже приведена сводка по 15 анкетам. Полная выгрузка ответов лежит в [`survey/responses.csv`](survey/responses.csv).
+Ниже приведена сводка по 15 анкетам.
 
 ![Сводка результатов опроса](assets/survey-results-summary.png)
 
@@ -222,11 +222,7 @@
 ```text
 practical-works/practical-work-07/
 ├── report.md                              — этот отчёт
-├── questionnaire.md                       — вопросы анкеты и инструкция по созданию формы
 ├── src/                                   — исходник прототипа сайта
-├── survey/
-│   ├── create-google-form.gs              — скрипт автоматического создания Google Формы
-│   └── responses.csv                      — 15 анкет с ответами
 └── assets/
     ├── survey-results-summary.png         — сводка ответов: оценки и распределения
     ├── survey-results-feedback.png        — пожелания и комментарии участников
