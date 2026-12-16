@@ -14,7 +14,7 @@
 
 **Ссылка на опрос:** https://docs.google.com/forms/d/e/1FAIpQLSf0nO1WuyjAKHati9WqDAXy6p3M7jD0lH9EKbk1lEvS9aShUw/viewform
 
-**Ссылка на результаты опроса:** https://docs.google.com/forms/d/1eWLMy5VSmyvgtQO1pcSllyqOxpJYrdHgcAvdq9yEGk0/viewanalytics
+**Ссылка на результаты опроса:** https://docs.google.com/forms/d/e/1FAIpQLSf0nO1WuyjAKHati9WqDAXy6p3M7jD0lH9EKbk1lEvS9aShUw/viewanalytics
 
 **Материалы работы:**
 
