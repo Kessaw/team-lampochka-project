@@ -1,0 +1,22 @@
+.header {
+    margin-top: 22px;
+
+    &__way {
+
+        &-link {
+            text-decoration: none;
+        }
+    }
+
+    h2 {
+        margin-top: 28px;
+    }
+
+    h4 {
+        margin-top: 12px;
+    }
+
+    p {
+        margin-top: 44px;
+    }
+}
