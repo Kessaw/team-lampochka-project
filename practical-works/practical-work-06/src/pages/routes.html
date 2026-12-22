@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шагом</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/src/sass/style.scss">
+</head>
+
+<body>
+    <div class="burger">
+        <div class="container">
+            <div class="burger__header">
+                <img src="/src/assets/img/logo_website.png" alt="logo" class="burger__header-logo">
+                <div class="burger__header-close">
+                    <span class="burger__header-line"></span>
+                    <span class="burger__header-line"></span>
+                </div>
+            </div>
+            <div class="burger__menu">
+                <ul class="burger__menu-links">
+                    <li class="burger__menu-link title-h2-big"><a href="/index.html">Главная</a></li>
+                    <li class="burger__menu-link title-h2-big"><a href="/src/pages/routes.html">Маршруты</a></li>
+                    <li class="burger__menu-link title-h2-big"><a href="/src/pages/save.html">Сохраненные</a></li>
+                </ul>
+                <a href="/src/pages/routes.html" class="burger__menu-btn">
+                    <p class="paragraph-small">Найти свой маршрут</p>
+                    <span class="icon-link-ext"></span>
+                </a>
+                <div class="burger__menu-footer">
+                    <p class="paragraph-small burger__menu-ps paragraph-opacity">Хорошие места ближе, чем кажется.</p>
+                    <div class="burger__menu-sup">
+                        <p class="paragraph-big">Написать нам</p>
+                        <span class="icon-link-ext"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <nav class="navigation">
+        <div class="container">
+            <div class="navigation__wrapper">
+                <img src="/src/assets/img/logo_website.png" alt="logo" class="navigation__logo">
+                <div class="navigation__links">
+                    <a href="/index.html" class="navigation__links-link title-h5">Главная</a>
+                    <a href="/src/pages/routes.html" class="navigation__links-link title-h5">Маршруты</a>
+                    <a href="/src/pages/save.html" class="navigation__links-link title-h5">Сохранённые</a>
+                </div>
+                <div class="navigation__burger">
+                    <span class="navigation__burger-line"></span>
+                    <span class="navigation__burger-line"></span>
+                    <span class="navigation__burger-line"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section class="header">
+        <div class="container">
+            <div class="header__way">
+                <a href="/index.html" class="header__way-link paragraph-small paragraph-opacity">Главная / </a>
+                <a href="/src/pages/routes.html" class="header__way-link paragraph-small paragraph-opacity">
+                    Маршруты</a>
+            </div>
+            <h2 class="title-h2-big">Куда хочется пойти?</h2>
+            <h4 class="title-h4 paragraph-opacity">Пешие маршруты для маленьких открытий. Выберите место, время и
+                настроение.</h4>
+            <p class=" header__count paragraph-big paragraph-opacity">24 маршрута в каталоге</p>
+        </div>
+    </section>
+    <section class="filter">
+        <div class="container">
+            <div class="filter__search">
+                <input id="search" type="text" class="filter__search-input" required
+                    placeholder="Введите название маршрута">
+                <div class="filter__wrapper">
+                    <select data-search="duration" name="select" class="filter__search-select" id="duration">
+                        <option value="" disabled selected hidden>Длительность</option>
+                        <option value="all">Любая длительность</option>
+                        <option value="1">До 1 часа</option>
+                        <option value="2">От 1 до 2 часов</option>
+                        <option value="4">От 2 до 4 часов</option>
+                        <option value="inf">Больше 4 часов</option>
+                    </select>
+                    <select data-search="difficulty" name="select" class="filter__search-select" id="complexity">
+                        <option value="" disabled selected hidden>Сложность</option>
+                        <option value="all">Любая сложность</option>
+                        <option value="easy">Лёгкий</option>
+                        <option value="medium">Средний</option>
+                    </select>
+                    <select data-search="distance" name="select" class="filter__search-select" id="distance">
+                        <option value="" disabled selected hidden>Расстояние</option>
+                        <option value="all">Любое расстояние</option>
+                        <option value="5">До 5 км</option>
+                        <option value="10">От 5 до 10 км</option>
+                        <option value="inf">Больше 10 км</option>
+                    </select>
+                </div>
+                <button class="filter__search-btn ">Найти маршрут <span class="icon-link-ext"></span></button>
+            </div>
+            <div class="filter__options">
+                <button name="optionBtn" class="filter__options-btn filter__options-btn_active" data-category="all">Все
+                    маршруты</button>
+                <button name="optionBtn" class="filter__options-btn" data-category="water">У воды</button>
+                <button name="optionBtn" class="filter__options-btn" data-category="forest">В лесу</button>
+                <button name="optionBtn" class="filter__options-btn" data-category="city">В городе</button>
+                <button name="optionBtn" class="filter__options-btn" data-category="kids">С детьми</button>
+            </div>
+        </div>
+    </section>
+    <section class="list">
+        <div class="container">
+            <div class="list__wrapper wrapper">
+                <!-- <div class="list__card">
+                    <div class="list__card-image">
+                        <p class="list__card-level paragraph-small">Лёгкий</p>
+                        <span class="list__card-bookmark icon-bookmark-empty"></span>
+                    </div>
+                    <div class="list__card-content">
+                        <div class="list__card-header">
+                            <p class="list__card-location paragraph-small paragraph-opacity">Курортный
+                                район
+                            </p>
+                            <p class="list__card-rating paragraph-small">
+                                <span class="icon-star"></span>4.9
+                            </p>
+                        </div>
+                        <h3 class="title-h3 list__card-title">Тишина Комаровского берега</h3>
+                        <p class="paragraph-small paragraph-opacity list__card-paragraph">Сосны, дюны и солёный воздух.
+                            Неспешная
+                            прогулка вдоль Финского залива.</p>
+                        <div class="list__card-footer">
+                            <p class="paragraph-big">4,8 км · 1 ч 30 мин</p>
+                            <p class="list__card-start paragraph-small paragraph-opacity">Старт: Ж/д станция «Комарово»
+                            </p>
+                            <p class="list__card-view paragraph-small paragraph-opacity">Пляж, экотропа, вид на залив
+                            </p>
+                            <span class="icon-link-ext"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="list__card">
+                    <div class="list__card-image">
+                        <p class="list__card-level paragraph-small">Лёгкий</p>
+                        <span class="list__card-bookmark icon-bookmark-empty"></span>
+                    </div>
+                    <div class="list__card-content">
+                        <div class="list__card-header">
+                            <p class="list__card-location paragraph-small paragraph-opacity">Курортный
+                                район
+                            </p>
+                            <p class="list__card-rating paragraph-small">
+                                <span class="icon-star"></span>4.9
+                            </p>
+                        </div>
+                        <h3 class="title-h3 list__card-title">Тишина Комаровского берега</h3>
+                        <p class="paragraph-small paragraph-opacity list__card-paragraph">Сосны, дюны и солёный воздух.
+                            Неспешная
+                            прогулка вдоль Финского залива.</p>
+                        <div class="list__card-footer">
+                            <p class="paragraph-big">4,8 км · 1 ч 30 мин</p>
+                            <p class="list__card-start paragraph-small paragraph-opacity">Старт: Ж/д станция «Комарово»
+                            </p>
+                            <p class="list__card-view paragraph-small paragraph-opacity">Пляж, экотропа, вид на залив
+                            </p>
+                            <span class="icon-link-ext"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="list__card">
+                    <div class="list__card-image">
+                        <p class="list__card-level paragraph-small">Лёгкий</p>
+                        <span class="list__card-bookmark icon-bookmark-empty"></span>
+                    </div>
+                    <div class="list__card-content">
+                        <div class="list__card-header">
+                            <p class="list__card-location paragraph-small paragraph-opacity">Курортный
+                                район
+                            </p>
+                            <p class="list__card-rating paragraph-small">
+                                <span class="icon-star"></span>4.9
+                            </p>
+                        </div>
+                        <h3 class="title-h3 list__card-title">Тишина Комаровского берега</h3>
+                        <p class="paragraph-small paragraph-opacity list__card-paragraph">Сосны, дюны и солёный воздух.
+                            Неспешная
+                            прогулка вдоль Финского залива.</p>
+                        <div class="list__card-footer">
+                            <p class="paragraph-big">4,8 км · 1 ч 30 мин</p>
+                            <p class="list__card-start paragraph-small paragraph-opacity">Старт: Ж/д станция «Комарово»
+                            </p>
+                            <p class="list__card-view paragraph-small paragraph-opacity">Пляж, экотропа, вид на залив
+                            </p>
+                            <span class="icon-link-ext"></span>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+            <button class="list-more more">Показать ещё 6 маршрутов<span class="icon-down-big"></span></button>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <div class="footer__header">
+                    <h2 class="footer__header-title">Шагом</h2>
+                    <p class="footer__header-paragraph">Хорошие места ближе, чем кажется.</p>
+                </div>
+                <div class="footer__content">
+                    <a href="/src/pages/routes.html" class="footer__content-link">Маршруты</a>
+                    <a href="#" class="footer__content-link">О сервисе</a>
+                    <a href="#" class="footer__content-link">Написать нам <span class="icon-link-ext"></span></a>
+                    <a href="#" class="footer__content-policy">Политика конфиденциальности</a>
+                    <p class="footer__content-copyright">© 2026 Шагом</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="/src/js/routes.js"></script>
+</body>
+
+</html>

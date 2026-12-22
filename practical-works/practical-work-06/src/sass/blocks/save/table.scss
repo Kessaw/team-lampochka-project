@@ -1,0 +1,327 @@
+.table {
+    margin-top: 32px;
+
+    &__wrapper {
+        display: flex;
+        column-gap: 28px;
+    }
+
+    &__collections {
+        padding: 24px 20px;
+        max-width: 242px;
+        width: 100%;
+        border-radius: 16px;
+        background: #ecefe5;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__choice {
+        margin-top: 19px;
+        display: flex;
+        flex-direction: column;
+        row-gap: 25px;
+        border-bottom: 3px solid #e4e6de;
+        padding-bottom: 28px;
+
+        &-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 18px;
+            border-radius: 23px;
+            max-width: 218px;
+            height: 46px;
+            background: #ecefe5;
+            cursor: pointer;
+
+            &_active {
+                background: #20291f;
+
+                p {
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+    &__new {
+        margin-top: 20px;
+
+        &-btn {
+            background: #ecefe5;
+            border: none;
+            cursor: pointer;
+
+            span {
+                font-size: 12px;
+                margin-right: 5px;
+            }
+        }
+    }
+
+    &__routes {
+        flex: 1;
+        background: #fff;
+        border-radius: 16px;
+        padding: 24px 32px;
+    }
+
+    &__info {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+        margin-bottom: 24px;
+
+        .title-h3 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #20291f;
+            margin: 0;
+        }
+
+        .paragraph-big {
+            font-size: 18px;
+            color: #999;
+        }
+    }
+
+    &__header {
+        width: 100%;
+        display: grid;
+
+        grid-template-columns:
+            minmax(160px, 2fr) minmax(64px, 1fr) minmax(84px, 1fr) minmax(96px, 1fr) minmax(120px, auto);
+        gap: 16px;
+    }
+
+    &__row {
+        display: contents;
+
+        &--head {
+            .table__col {
+                font-size: 13px;
+                color: #999;
+                font-weight: 400;
+                padding: 12px 0 16px;
+                border-bottom: 1px solid #eaeaea;
+            }
+        }
+
+        &:not(&--head) {
+            .table__col {
+                padding: 20px 0;
+                border-bottom: 1px solid #eaeaea;
+            }
+        }
+    }
+
+    &__col {
+        display: flex;
+        align-items: center;
+        min-width: 0;
+
+        &--route {
+            min-width: 0;
+        }
+
+        &--distance,
+        &--time {
+            font-size: 14px;
+            color: #20291f;
+            white-space: nowrap;
+        }
+
+        &--difficulty {
+            justify-content: center;
+        }
+
+        &--action {
+            justify-content: flex-end;
+        }
+    }
+
+
+    .route-card {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 0;
+
+        &__img {
+            width: 48px;
+            height: 48px;
+            border-radius: 8px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        &__info {
+            min-width: 0;
+            flex: 1;
+        }
+
+        &__title {
+
+            font-size: 14px;
+            font-weight: 500;
+            color: #20291f;
+            margin: 0 0 4px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        &__subtitle {
+            font-size: 12px;
+            margin: 0;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+    }
+
+    .badge {
+        display: inline-block;
+        padding: 6px 16px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 500;
+        white-space: nowrap;
+
+        &--light {
+            background: #e8f0e4;
+            color: #5a7a52;
+        }
+
+        &--medium {
+            background: #f5f0e8;
+            color: #8a7a5a;
+        }
+    }
+
+    .btn-delete {
+        background: none;
+        border: none;
+        color: #c44;
+        font-size: 13px;
+        cursor: pointer;
+        padding: 6px 12px;
+        border-radius: 8px;
+        transition: background 0.2s;
+        white-space: nowrap;
+
+        &:hover {
+            background: #fee;
+        }
+    }
+
+    &__footer {
+        padding: 16px 0 0;
+        margin-top: 8px;
+
+        p {
+            font-size: 13px;
+            color: #999;
+        }
+    }
+}
+
+.route-card__collection {
+    border: none;
+    background: transparent;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    padding: 0;
+}
+
+.table__empty {
+    grid-column: 1 / -1;
+    padding: 24px 0;
+}
+
+.list__card-bookmark {
+    cursor: pointer;
+
+    &_active {
+        color: #20291f;
+    }
+}
+
+.route-actions {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    &__menu {
+        position: absolute;
+        top: calc(100% + 6px);
+        right: 0;
+        min-width: 170px;
+        background: #fff;
+        border: 1px solid #eaeaea;
+        border-radius: 12px;
+        padding: 6px;
+        display: none;
+        flex-direction: column;
+        z-index: 10;
+        box-shadow: 0 8px 24px rgba(32, 41, 31, .08);
+    }
+
+    &_open &__menu {
+        display: flex;
+    }
+
+    &__item {
+        border: none;
+        background: none;
+        text-align: left;
+        padding: 8px 10px;
+        border-radius: 8px;
+        font-size: 13px;
+        color: #20291f;
+        cursor: pointer;
+        white-space: nowrap;
+
+        &:hover {
+            background: #ecefe5;
+        }
+
+        &_active {
+            background: #ecefe5;
+            font-weight: 500;
+        }
+    }
+}
+
+.btn-collection {
+    background: #ecefe5;
+    border: none;
+    color: #20291f;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background .2s;
+
+    &:hover {
+        background: #e4e6de;
+    }
+}
+
+.table__choice-delete {
+    margin-left: 8px;
+    color: #c44;
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    opacity: .5;
+    transition: opacity .2s;
+
+    &:hover {
+        opacity: 1;
+    }
+}

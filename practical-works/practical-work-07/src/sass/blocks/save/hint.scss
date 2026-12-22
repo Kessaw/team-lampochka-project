@@ -1,0 +1,33 @@
+.hint {
+    margin-top: 90px;
+    margin-bottom: 60px;
+
+    &__wrapper {
+        padding: 28px;
+        background: #e9eddf;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        row-gap: 16px;
+    }
+
+    &-btn {
+        padding: 16px 22px;
+        margin-top: 38px;
+        display: flex;
+        align-items: center;
+        column-gap: 5px;
+        border-radius: 23px;
+        width: 244px;
+        height: 46px;
+        background: #d8ed83;
+        text-decoration: none;
+        cursor: pointer;
+    }
+}

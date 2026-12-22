@@ -1,0 +1,35 @@
+.works {
+    margin-top: 65px;
+    padding: 44px 0px 80px 0px;
+    background: #e9eddf;
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        row-gap: 36px;
+    }
+
+    &__header {
+        display: flex;
+        flex-direction: column;
+        row-gap: 25px;
+    }
+
+    &__content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+        column-gap: 20px;
+
+        &-point {
+            h3 {
+                margin-top: 31px;
+            }
+
+            p {
+                margin-top: 17px;
+            }
+        }
+    }
+}
