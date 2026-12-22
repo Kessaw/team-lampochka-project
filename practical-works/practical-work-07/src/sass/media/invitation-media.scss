@@ -1,0 +1,36 @@
+@media screen and (max-width: 768px) {
+    .invitation {
+        padding: 32px 36px;
+
+        &__wrapper {
+            grid-template-columns: none;
+            grid-template-rows: repeat(2, 1fr);
+            row-gap: 24px;
+        }
+
+        &__content {
+            justify-self: start;
+
+            &-btn {
+                margin-top: 24px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 398px) {
+    .invitation {
+        padding: 36px 20px;
+
+        &__wrapper {
+            row-gap: 15px;
+        }
+
+        &__content {
+
+            &-btn {
+                margin-top: 15px;
+            }
+        }
+    }
+}
