@@ -2,7 +2,8 @@ export default class Filter {
     constructor({ list = null,
         filter = null,
         activeClass = null,
-        url = null
+        url = null,
+        savedUrl = null
     } = null) {
         this.list = document.querySelector(list);
         this.wrapper = this.list.querySelector('.wrapper');
@@ -12,12 +13,15 @@ export default class Filter {
         this.selects = this.filter.querySelectorAll('[name="select"]');
         this.optionBtn = this.filter.querySelectorAll('[name="optionBtn"]');
         this.url = url;
+        this.savedUrl = savedUrl;
         this.activeClass = activeClass;
         this.cards = [];
+        this.saved = [];
     }
 
     async init() {
         this.data = await this.getData(this.url);
+        this.saved = await this.getData(this.savedUrl) || [];
 
         const oldData = this.data.slice(0, 3);
 
@@ -34,6 +38,8 @@ export default class Filter {
         this.showMore();
         this.search();
 
+        const count = document.querySelector('.header__count ').textContent = `${this.data.length} маршрутов в каталоге`;
+        this.moreBtn.textContent = `Показать еще ${this.data.length - 3}`;
     }
 
     search() {
@@ -158,6 +164,42 @@ export default class Filter {
 
         this.wrapper.append(card);
         this.cards.push(card);
+        this.bookmark(card, id);
+    }
+
+    bookmark(card, id) {
+        const bookmark = card.querySelector('.list__card-bookmark');
+
+        const setIcon = (isSaved) => {
+            bookmark.classList.toggle('icon-bookmark-empty', !isSaved);
+            bookmark.classList.toggle('icon-bookmark', isSaved);
+            bookmark.classList.toggle('list__card-bookmark_active', isSaved);
+        };
+
+        setIcon(this.saved.some(item => item.routeId === id));
+
+        bookmark.addEventListener('click', async () => {
+            const current = this.saved.find(item => item.routeId === id);
+
+            if (current) {
+                await fetch(`${this.savedUrl}/${current.id}`, { method: 'DELETE' });
+                this.saved = this.saved.filter(item => item.routeId !== id);
+                setIcon(false);
+            } else {
+                const route = this.data.find(route => route.id === id);
+                const { id: routeId, ...rest } = route;
+
+                const response = await fetch(this.savedUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ ...rest, routeId, collection: '' })
+                });
+
+                const saved = await response.json();
+                this.saved.push(saved);
+                setIcon(true);
+            }
+        });
     }
 
     showMore() {

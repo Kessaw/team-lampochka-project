@@ -16,6 +16,7 @@
         }
 
         &-btn {
+            outline: none;
             padding: 16px 22px;
             margin-top: 38px;
             display: flex;
@@ -26,6 +27,12 @@
             height: 52px;
             background: #d8ed83;
             text-decoration: none;
+            transition: all 0.5s ease-in;
+
+            &:hover {
+                scale: 1.05;
+                border: solid 1px black;
+            }
         }
 
         p:nth-last-child(1) {

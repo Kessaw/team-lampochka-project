@@ -14,8 +14,7 @@ window.addEventListener('DOMContentLoaded', () => {
         list: '.list',
         filter: '.filter',
         activeClass: 'filter__options-btn_active',
-        url: 'http://localhost:3000/routes'
+        url: 'http://localhost:3000/routes',
+        savedUrl: 'http://localhost:3000/saved'
     }).init();
-
-
 });

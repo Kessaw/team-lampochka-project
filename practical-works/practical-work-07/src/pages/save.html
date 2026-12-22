@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шагом</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/src/sass/style.scss">
+</head>
+
+<body>
+    <div class="burger">
+        <div class="container">
+            <div class="burger__header">
+                <img src="/src/assets/img/logo_website.png" alt="logo" class="burger__header-logo">
+                <div class="burger__header-close">
+                    <span class="burger__header-line"></span>
+                    <span class="burger__header-line"></span>
+                </div>
+            </div>
+            <div class="burger__menu">
+                <ul class="burger__menu-links">
+                    <li class="burger__menu-link title-h2-big"><a href="/index.html">Главная</a></li>
+                    <li class="burger__menu-link title-h2-big"><a href="/src/pages/routes.html">Маршруты</a></li>
+                    <li class="burger__menu-link title-h2-big"><a href="/src/pages/save.html">Сохраненные</a></li>
+                </ul>
+                <a href="/src/pages/routes.html" class="burger__menu-btn">
+                    <p class="paragraph-small">Найти свой маршрут</p>
+                    <span class="icon-link-ext"></span>
+                </a>
+                <div class="burger__menu-footer">
+                    <p class="paragraph-small burger__menu-ps paragraph-opacity">Хорошие места ближе, чем кажется.</p>
+                    <div class="burger__menu-sup">
+                        <p class="paragraph-big">Написать нам</p>
+                        <span class="icon-link-ext"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <nav class="navigation">
+        <div class="container">
+            <div class="navigation__wrapper">
+                <img src="/src/assets/img/logo_website.png" alt="logo" class="navigation__logo">
+                <div class="navigation__links">
+                    <a href="/index.html" class="navigation__links-link title-h5">Главная</a>
+                    <a href="/src/pages/routes.html" class="navigation__links-link title-h5">Маршруты</a>
+                    <a href="/src/pages/save.html" class="navigation__links-link title-h5">Сохранённые</a>
+                </div>
+                <div class="navigation__burger">
+                    <span class="navigation__burger-line"></span>
+                    <span class="navigation__burger-line"></span>
+                    <span class="navigation__burger-line"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section class="title">
+        <div class="container">
+            <div class="title__way">
+                <a href="/index.html" class="title__way-link paragraph-small paragraph-opacity">Главная / </a>
+                <a href="/src/pages/routes.html" class="title__way-link paragraph-small paragraph-opacity">
+                    Сохраненные</a>
+            </div>
+            <div class="title__wrapper">
+                <div class="title__wrapper-text">
+                    <h2 class="title-h2-big">Места, которые ждут вас</h2>
+                    <p class="paragraph-big paragraph-opacity">Ваши будущие прогулки — в одной коллекции. Возвращайтесь
+                        к
+                        ним, когда
+                        захотите.</p>
+                </div>
+                <a href="/src/pages/routes.html" class="title__wrapper-link">Найти ещё маршруты <span
+                        class="icon-link-ext"></span></a>
+            </div>
+        </div>
+    </section>
+    <section class="summary">
+        <div class="container">
+            <div class="summary__blocks">
+                <div class="summary__block">
+                    <h4>5</h4>
+                    <p class="paragraph-small paragraph-opacity">Сохранённых маршрутов</p>
+                </div>
+                <div class="summary__block">
+                    <h4>27,6 км</h4>
+                    <p class="paragraph-small paragraph-opacity">Новых впечатлений пешком</p>
+                </div>
+                <div class="summary__block">
+                    <h4>8 ч 45 мин</h4>
+                    <p class="paragraph-small paragraph-opacity">Прогулок в вашем темпе</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="table">
+        <div class="container">
+            <div class="table__wrapper">
+                <div class="table__collections">
+                    <p class="paragraph-small paragraph-opacity">Мои коллекции</p>
+                    <div class="table__choice">
+                        <button class="table__choice-btn table__choice-btn_active">
+                            <p class="paragraph-small">Все маршруты</p>
+                            <p class="paragraph-small">5</p>
+                        </button>
+                        <button class="table__choice-btn">
+                            <p class="paragraph-small">На выходные</p>
+                            <p class="paragraph-small paragraph-opacity">3</p>
+                        </button>
+                        <button class="table__choice-btn">
+                            <p class="paragraph-small">В городе</p>
+                            <p class="paragraph-small paragraph-opacity">2</p>
+                        </button>
+                    </div>
+                    <div class="table__new">
+                        <button class="table__new-btn"> <span class="icon-plus-1"></span>Новая коллекция</button>
+                        <p class="paragraph-small paragraph-opacity"></p>
+                    </div>
+                </div>
+                <div class="table__routes">
+                    <div class="table__info">
+                        <h3 class="title-h3">Все маршруты</h3>
+                        <p class="paragraph-big paragraph-opacity">5</p>
+                    </div>
+
+                    <div class="table__header">
+                        <!-- Шапка таблицы -->
+                        <div class="table__row table__row--head">
+                            <div class="table__col table__col--route">Маршрут</div>
+                            <div class="table__col table__col--distance">Расстояние</div>
+                            <div class="table__col table__col--time">Время</div>
+                            <div class="table__col table__col--difficulty">Сложность</div>
+                            <div class="table__col table__col--action"></div>
+                        </div>
+
+                        <!-- Строка 1 -->
+                        <div class="table__row">
+                            <div class="table__col table__col--route">
+                                <div class="route-card">
+                                    <img src="/src/assets/img/Алтай.jpg" alt="Тишина Комаровского берега"
+                                        class="route-card__img">
+                                    <div class="route-card__info">
+                                        <p class="route-card__title">Тишина Комаровского берега</p>
+                                        <p class="route-card__subtitle paragraph-small paragraph-opacity">Комарово · На
+                                            выходные</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="table__col table__col--distance">
+                                <p class="paragraph-small">4,8 км</p>
+                            </div>
+                            <div class="table__col table__col--time">
+                                <p class="paragraph-small">1 ч 30 мин</p>
+                            </div>
+                            <div class="table__col table__col--difficulty">
+                                <span class="badge badge--light">Лёгкий</span>
+                            </div>
+                            <div class="table__col table__col--action">
+                                <button class="btn-delete">Удалить маршрут</button>
+                            </div>
+                        </div>
+
+                        <!-- Строка 2 -->
+                        <div class="table__row">
+                            <div class="table__col table__col--route">
+                                <div class="route-card">
+                                    <img src="/src/assets/img/Алтай.jpg" alt="Среди сосен и озёр"
+                                        class="route-card__img">
+                                    <div class="route-card__info">
+                                        <p class="route-card__title">Среди сосен и озёр</p>
+                                        <p class="route-card__subtitle paragraph-small paragraph-opacity">Зеленогорск ·
+                                            На выходные</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="table__col table__col--distance">
+                                <p class="paragraph-small">7,2 км</p>
+                            </div>
+                            <div class="table__col table__col--time">
+                                <p class="paragraph-small">2 ч 15 мин</p>
+                            </div>
+                            <div class="table__col table__col--difficulty">
+                                <span class="badge badge--medium">Средний</span>
+                            </div>
+                            <div class="table__col table__col--action">
+                                <button class="btn-delete">Удалить маршрут</button>
+                            </div>
+                        </div>
+
+                        <!-- Строка 3 -->
+                        <div class="table__row">
+                            <div class="table__col table__col--route">
+                                <div class="route-card">
+                                    <img src="/src/assets/img/Алтай.jpg" alt="Петербург без спешки"
+                                        class="route-card__img">
+                                    <div class="route-card__info">
+                                        <p class="route-card__title">Петербург без спешки</p>
+                                        <p class="route-card__subtitle paragraph-small paragraph-opacity">Центр · В
+                                            городе</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="table__col table__col--distance">
+                                <p class="paragraph-small">5,6 км</p>
+                            </div>
+                            <div class="table__col table__col--time">
+                                <p class="paragraph-small">2 часа</p>
+                            </div>
+                            <div class="table__col table__col--difficulty">
+                                <span class="badge badge--light">Лёгкий</span>
+                            </div>
+                            <div class="table__col table__col--action">
+                                <button class="btn-delete">Удалить маршрут</button>
+                            </div>
+                        </div>
+
+                        <!-- Строка 4 -->
+                        <div class="table__row">
+                            <div class="table__col table__col--route">
+                                <div class="route-card">
+                                    <img src="/src/assets/img/Алтай.jpg" alt="Сестрорецк: ближе к морю"
+                                        class="route-card__img">
+                                    <div class="route-card__info">
+                                        <p class="route-card__title">Сестрорецк: ближе к морю</p>
+                                        <p class="route-card__subtitle paragraph-small paragraph-opacity">Сестрорецк ·
+                                            На выходные</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="table__col table__col--distance">
+                                <p class="paragraph-small">6,4 км</p>
+                            </div>
+                            <div class="table__col table__col--time">
+                                <p class="paragraph-small">2 часа</p>
+                            </div>
+                            <div class="table__col table__col--difficulty">
+                                <span class="badge badge--light">Лёгкий</span>
+                            </div>
+                            <div class="table__col table__col--action">
+                                <button class="btn-delete">Удалить маршрут</button>
+                            </div>
+                        </div>
+
+                        <!-- Строка 5 -->
+                        <div class="table__row">
+                            <div class="table__col table__col--route">
+                                <div class="route-card">
+                                    <img src="/src/assets/img/Алтай.jpg" alt="Зелёный остров в городе"
+                                        class="route-card__img">
+                                    <div class="route-card__info">
+                                        <p class="route-card__title">Зелёный остров в городе</p>
+                                        <p class="route-card__subtitle paragraph-small paragraph-opacity">Елагин остров
+                                            · В городе</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="table__col table__col--distance">
+                                <p class="paragraph-small">3,6 км</p>
+                            </div>
+                            <div class="table__col table__col--time">
+                                <p class="paragraph-small">1 час</p>
+                            </div>
+                            <div class="table__col table__col--difficulty">
+                                <span class="badge badge--light">Лёгкий</span>
+                            </div>
+                            <div class="table__col table__col--action">
+                                <button class="btn-delete">Удалить маршрут</button>
+                            </div>
+                        </div>
+
+                        <!-- Подвал таблицы -->
+                        <div class="table__footer">
+                            <p class="paragraph-small paragraph-opacity">Показаны все 5 маршрутов</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="hint">
+        <div class="container">
+            <div class="hint__wrapper">
+                <div class="hint__info">
+                    <h3 class="title-h3">Планы могут подождать. Прогулка — нет.</h3>
+                    <p class="paragraph-big paragraph-opacity">Самое трудное — выйти за дверь. Маршрут вы уже нашли.</p>
+                </div>
+                <a href="/src/pages/routes.html" class="hint-btn">Выбрать прогулку<span
+                        class="icon-link-ext"></span></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <div class="footer__header">
+                    <h2 class="footer__header-title">Шагом</h2>
+                    <p class="footer__header-paragraph">Хорошие места ближе, чем кажется.</p>
+                </div>
+                <div class="footer__content">
+                    <a href="/src/pages/routes.html" class="footer__content-link">Маршруты</a>
+                    <a href="#" class="footer__content-link">О сервисе</a>
+                    <a href="#" class="footer__content-link">Написать нам <span class="icon-link-ext"></span></a>
+                    <a href="#" class="footer__content-policy">Политика конфиденциальности</a>
+                    <p class="footer__content-copyright">© 2026 Шагом</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="/src/js/save.js"></script>
+</body>
+
+</html>

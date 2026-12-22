@@ -1,0 +1,19 @@
+@media screen and (max-width: 768px) {
+    .summary {
+        margin-top: 32px;
+
+        &__blocks {
+            row-gap: 12px;
+            grid-template-columns: none;
+            grid-template-rows: repeat(3, 1fr);
+        }
+
+        &__block {
+            max-width: none;
+
+            h4 {
+                font-size: 28px;
+            }
+        }
+    }
+}
