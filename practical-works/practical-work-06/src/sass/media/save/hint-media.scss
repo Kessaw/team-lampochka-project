@@ -1,0 +1,18 @@
+@media screen and (max-width: 1000px) {
+    .hint {
+        margin-top: 32px;
+        margin-bottom: 40px;
+
+        &__wrapper {
+            padding: 24px;
+            flex-direction: column;
+            row-gap: 24px;
+            align-items: start;
+            justify-content: start;
+        }
+
+        &-btn {
+            margin-top: 0;
+        }
+    }
+}

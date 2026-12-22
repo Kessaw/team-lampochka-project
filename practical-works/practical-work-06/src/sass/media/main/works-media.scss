@@ -1,0 +1,19 @@
+@media screen and (max-width: 768px) {
+    .works {
+        &__content {
+            grid-template-columns: none;
+            grid-template-rows: repeat(3, 1f);
+            row-gap: 30px;
+
+            &-point {
+                h3 {
+                    margin-top: 11px;
+                }
+
+                p {
+                    margin-top: 12px;
+                }
+            }
+        }
+    }
+}

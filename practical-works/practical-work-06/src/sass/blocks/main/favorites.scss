@@ -1,0 +1,122 @@
+.favorites {
+    margin-top: 80px;
+
+    &__routes {
+        margin-top: 17px;
+        display: flex;
+        flex-direction: column;
+        row-gap: 18px;
+
+        a {
+            text-decoration: none;
+        }
+    }
+
+    &__slider {
+        margin-top: 35px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__wrapper {
+        max-width: 305px;
+        width: 100%;
+        overflow: hidden;
+        align-self: center;
+
+    }
+
+    &__track {
+        display: flex;
+        column-gap: 24px;
+        justify-content: center;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    &__slide {
+        width: 305px;
+        height: 450px;
+        flex-shrink: 0;
+        overflow: hidden;
+        border-radius: 18px;
+        display: grid;
+        grid-template-rows: 1.5fr 1fr;
+        transition: scale 0.5s ease-in-out;
+        cursor: pointer;
+
+        &:hover {
+            scale: 1.05;
+        }
+
+        &-image {
+            background: url('/src/assets/img/Побережье_Финского_залива.png') center / cover no-repeat;
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+            padding: 14px;
+        }
+
+        &-level {
+            border-radius: 14px;
+            padding: 7px 14px;
+            background: #f6f5f0;
+        }
+
+        &-bookmark {
+            padding: 8px;
+            background: #d8ed83;
+            border-radius: 100%;
+        }
+
+        &-content {
+            padding: 18px 20px;
+            background: #fff;
+        }
+
+        &-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+
+        &-footer {
+            margin-top: 26px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            a {
+                text-decoration: none;
+            }
+        }
+    }
+
+    &__navigation {
+        margin-top: 38px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        &-btns {
+            display: flex;
+            align-items: center;
+            column-gap: 16px;
+        }
+
+        &-next,
+        &-prev {
+            font-size: 24px;
+            padding: 9px;
+            background: #eeefe8;
+            border-radius: 100%;
+            cursor: pointer;
+        }
+    }
+
+    &__counter {
+        display: flex;
+        align-items: center;
+    }
+
+}

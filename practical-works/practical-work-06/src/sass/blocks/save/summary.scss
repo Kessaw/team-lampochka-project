@@ -1,0 +1,35 @@
+.summary {
+    margin-top: 60px;
+
+    &__blocks {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 24px;
+
+    }
+
+    &__block {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        row-gap: 10px;
+        padding: 20px 24px;
+        border-radius: 14px;
+        width: 100%;
+        max-width: 421px;
+        height: 112px;
+        background: #fff;
+
+        h4 {
+            font-style: normal;
+            line-height: normal;
+            font-weight: 500;
+            font-size: 31px;
+            color: #20291f;
+        }
+
+        &:nth-child(1) {
+            background: #e9eddf;
+        }
+    }
+}
